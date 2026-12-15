@@ -178,7 +178,7 @@
 
 <header>
   <h1><span>Ackley</span> TV Guide</h1>
-  <div class="sub">Nov 30–Dec 10, 2026 · all times Eastern · racing, football, and what else is on</div>
+  <div class="sub">Dec 14–24, 2026 · all times Eastern · racing, football, and what else is on</div>
 </header>
 
 <div class="upnext" id="upnext"></div>
@@ -223,25 +223,14 @@
 const DV = 'https://dirtvision.com/event/';
 const FL = 'https://www.floracing.com/events/';
 const EV = [
-{c:'dv',d:'2026-11-30',t:'19:55',n:'iRacing',s:'iRacing',u:'https://dirtvision.com/game/11-30-26-iracing-pro-series-sprint-car'},
-{c:'dv',d:'2026-12-05',t:'13:00',n:'Millbridge Speedway',s:'Millbridge Speedway',u:'https://dirtvision.com/12-9-26-millbridge-speedway'},
-{c:'dv',d:'2026-12-07',t:'19:55',n:'iRacing',s:'iRacing',u:'https://dirtvision.com/game/12-7-26-iracing-pro-series-sprint-cars'},
-{c:'flo',d:'2026-12-02',t:'10:00',n:'Snowball Derby at Five Flags',s:'Five Flags Speedway · Pensacola, FL',u:FL+'15686492-2026-snowball-derby-at-five-flags-speedway'},
-{c:'flo',d:'2026-12-03',t:'10:45',n:'Snowball Derby at Five Flags Day 1',s:'Five Flags Speedway · Pensacola, FL',u:FL+'15686492-2026-snowball-derby-at-five-flags-speedway'},
-{c:'flo',d:'2026-12-03',t:'15:00',n:'Eibach Gateway Dirt Nationals',s:'The Dome at America\'s Center · St. Louis, MO',u:FL+'15306523-2026-gateway-dirt-nationals'},
-{c:'flo',d:'2026-12-04',t:'10:45',n:'Snowball Derby at Five Flags Day 2',s:'Five Flags Speedway · Pensacola, FL',u:FL+'15686492-2026-snowball-derby-at-five-flags-speedway'},
-{c:'flo',d:'2026-12-04',t:'15:00',n:'Eibach Gateway Dirt Nationals',s:'The Dome at America\'s Center · St. Louis, MO',u:FL+'15306523-2026-gateway-dirt-nationals'},
-{c:'flo',d:'2026-12-05',t:'10:45',n:'Snowball Derby at Five Flags Day 3',s:'Five Flags Speedway · Pensacola, FL',u:FL+'15686492-2026-snowball-derby-at-five-flags-speedway'},
-{c:'flo',d:'2026-12-05',t:'15:00',n:'Eibach Gateway Dirt Nationals',s:'The Dome at America\'s Center · St. Louis, MO',u:FL+'15306523-2026-gateway-dirt-nationals'},
-{c:'flo',d:'2026-12-06',t:'12:00',n:'Snowball Derby at Five Flags Day 4',s:'Five Flags Speedway · Pensacola, FL',u:FL+'15686492-2026-snowball-derby-at-five-flags-speedway'},
-{c:'gb',d:'2026-12-06',t:'13:00',n:'Packers at New Orleans Saints',s:'Week 13 · Caesars Superdome · FOX',u:'https://ackleytvguide.github.io/packers/'},
-{c:'mia',d:'2026-12-06',t:'16:05',n:'Dolphins at Denver Broncos',s:'Week 13 · Empower Field at Mile High · FOX',u:'https://ackleytvguide.github.io/dolphins/'},
-{c:'tb',d:'2026-11-30',t:'20:15',n:'Buccaneers vs Carolina Panthers',s:'Week 12 · Raymond James Stadium · ESPN',u:'https://ackleytvguide.github.io/bucs/'},
-{c:'tb',d:'2026-12-06',t:'13:00',n:'Buccaneers vs Los Angeles Chargers',s:'Week 13 · Raymond James Stadium · CBS',u:'https://ackleytvguide.github.io/bucs/'},
+{c:'dv',d:'2026-12-14',t:'19:00',n:'iRacing Pro Series Sprint Cars',s:'iRacing',u:'https://dirtvision.com/game/12-14-26-iracing-pro-series-sprint-cars'},
+{c:'gb',d:'2026-12-20',t:'13:00',n:'Packers vs Miami Dolphins',s:'Week 15 · Lambeau Field · FOX',u:'https://ackleytvguide.github.io/packers/'},
+{c:'mia',d:'2026-12-20',t:'13:00',n:'Dolphins at Green Bay Packers',s:'Week 15 · Lambeau Field · FOX',u:'https://ackleytvguide.github.io/dolphins/'},
+{c:'tb',d:'2026-12-20',t:'13:00',n:'Buccaneers vs New Orleans Saints',s:'Week 15 · Raymond James Stadium · FOX',u:'https://ackleytvguide.github.io/bucs/'},
 ];
 
 // ---- config -----------------------------------------------------------
-const DAYS = ['2026-11-30','2026-12-01','2026-12-02','2026-12-03','2026-12-04','2026-12-05','2026-12-06','2026-12-07','2026-12-08','2026-12-09','2026-12-10'];
+const DAYS = ['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-19','2026-12-20','2026-12-21','2026-12-22','2026-12-23','2026-12-24'];
 let START = 15*60, END = 23*60;               // recomputed per day in render()
 const PXPM = 2.1, BLOCK = 175;                // px per minute, nominal block length
 const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
